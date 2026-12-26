@@ -13,7 +13,11 @@ There is also a cheat sheet and a free-play playground.
 
 ## Run it
 
-Open `index.html` in a browser. There is no build step, server or account. Any static host (GitHub Pages, S3) works too. Progress is saved in the learner's browser only.
+Open `index.html` in a browser. There is no build step, server or account. Any static host works too. Progress is saved in the learner's browser only.
+
+## GitHub Pages
+
+The site is served straight from the repository root. In **Settings > Pages**, set Source to **Deploy from a branch**, pick the default branch and **/ (root)**, then Save. It appears at https://echang15.github.io/terminal-basics/ and updates on every push to that branch. The empty `.nojekyll` file tells GitHub to serve the files as they are.
 
 ## How it fits together
 
